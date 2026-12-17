@@ -1,0 +1,7 @@
+{
+    "name": "padilla/cambio-pasaje",
+    "description": "Simulación de cambio de pasaje interprovincial",
+    "type": "project",
+    "require": {"php": ">=8.1", "ext-pdo_mysql": "*", "ext-mysqli": "*"},
+    "autoload": {"psr-4": {"Terminal\\": "src/"}}
+}
