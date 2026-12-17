@@ -133,7 +133,7 @@ El paquete incluye la verificación posterior. La captura inicial de este caso n
 **Capturas finales de RF04**
 
 - [RF04_mysql_01.jpg](pruebas/evidencias/RF04_mysql_01.JPG) debe mostrar el boleto vigente y las solicitudes, con el ID 2 Cancelada y el motivo «Pasajera desiste».
-- [RF04_mysql_02.jpg](pruebas/evidencias/RF04_mysql_02.jpg) debe mostrar las versiones, el estado de C-90 y el movimiento de cancelación del ID 2.
+- [RF04_mysql_02.jpg](pruebas/evidencias/RF04_mysql_02.JPG) debe mostrar las versiones, el estado de C-90 y el movimiento de cancelación del ID 2.
 
 ## Comprobación desde el PHP entregado
 
